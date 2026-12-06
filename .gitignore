@@ -1,0 +1,33 @@
+# 密钥与环境变量 —— 绝对不要提交
+.env
+.env.*
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 运行产物 / 个人数据
+聊天记录.json
+聊天记录.txt
+测试结果.md
+统计.txt
+
+# 构建产物（index.json 可用 build_index.py 重新生成，不必入库）
+index.json
+
+# 编辑器
+.vscode/
+练习册/
+text.py
+11.27.py
+api_tools.py
+api_main.py
+app_demo.py
+练习集-第1批.md
+练习集-第2批.md
+notes/
+学习进度.md
+简历.md
+简历.html
+测试集-20题.md
+简历.pdf
